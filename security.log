@@ -1,0 +1,49 @@
+{"level":"info","message":"Server started on port 8080"}
+{"level":"info","message":"Database synced"}
+info: Server started on port 8080
+info: Database synced
+info: Server started on port 8080
+info: Database synced
+info: POST /api/auth/signup - IP: ::1
+info: Server started on port 8080
+info: Database synced
+info: POST /api/auth/signup - IP: ::1 - Body: {"username":"<script>alert(\"XSS\")</script>","email":"final@test.com","password":"123456"}
+info: Server started on port 8080
+info: Database synced
+info: POST /api/auth/signup - IP: ::1 - Body: {"username":"<script>alert(\"XSS\")</script>","email":"final2@test.com","password":"123456"}
+info: POST /api/auth/signin - IP: ::1 - Body: {"username":"<script>alert(\"XSS\")</script>","password":"123456"}
+info: GET /profile - IP: ::1 - Body: {}
+warn: Unauthorized access attempt
+info: GET /profile - IP: ::1 - Body: {}
+warn: Unauthorized access attempt
+info: Server started on port 8080
+info: Database synced
+info: GET /profile - IP: ::1 - Body: {}
+warn: Invalid or expired token
+info: POST /api/auth/signin - IP: ::1 - Body: {"username":"<script>alert(\"XSS\")</script>","password":"123456"}
+info: POST /api/auth/signin - IP: ::1 - Body: {"username":"<script>alert(\"XSS\")</script>","password":"123456"}
+info: POST /api/auth/signin - IP: ::1 - Body: {"username":"<script>alert(\"XSS\")</script>","password":"123456"}
+info: POST /api/auth/signin - IP: ::1 - Body: {"username":"<script>alert(\"XSS\")</script>","password":"123456"}
+info: POST /api/auth/signup - IP: ::1 - Body: {"username":"testuser","email":"testuser@test.com","password":"123456"}
+info: POST /api/auth/signin - IP: ::1 - Body: {"username":"testuser","password":"123456"}
+info: GET /profile - IP: ::1 - Body: {}
+warn: Invalid or expired token
+info: GET /profile - IP: ::1 - Body: {}
+warn: Invalid or expired token
+info: GET /profile - IP: ::1 - Body: {}
+warn: Invalid or expired token
+info: GET /api/test/user - IP: ::1 - Body: {}
+info: GET /api/test/user - IP: ::1 - Body: {}
+info: Server started on port 8080
+info: Database synced
+info: Server started on port 8080
+info: Database synced
+info: Server started on port 8080
+info: Database synced
+info: Server started on port 8080
+info: Database synced
+info: HTTPS server started on port 8080
+info: Database synced
+info: GET / - IP: ::1 - Body: {}
+info: Root endpoint accessed
+info: GET /favicon.ico - IP: ::1 - Body: {}

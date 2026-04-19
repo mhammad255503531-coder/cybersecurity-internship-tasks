@@ -16,11 +16,15 @@
   "author": "bezkoder",
   "license": "ISC",
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
     "express": "^4.18.2",
-    "jsonwebtoken": "^9.0.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
     "mysql2": "^2.3.3",
-    "sequelize": "^6.32.1"
+    "sequelize": "^6.32.1",
+    "validator": "^13.15.35",
+    "winston": "^3.19.0"
   }
 }

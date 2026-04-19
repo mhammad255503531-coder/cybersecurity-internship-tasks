@@ -1,7 +1,7 @@
 module.exports = {
   HOST: "localhost",
   USER: "root",
-  PASSWORD: "123456",
+  PASSWORD: "Hammad123@",
   DB: "testdb",
   dialect: "mysql",
   pool: {
